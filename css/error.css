@@ -1,0 +1,38 @@
+body{
+    font-family: 'Tajawal', sans-serif;
+
+}
+
+div{
+    width: 100%;
+}
+
+div div{
+    width: 395px;
+    background-color: rgb(200, 10, 130);
+    border-radius: 15px;
+}
+
+div button{
+    width: 220px;
+    padding: 15px;
+    margin-bottom:20px;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 22px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+div button:hover{
+    background-color: black;
+}
+
+div p{
+    font-size: 22px;
+    font-weight: bold;
+    color: aqua;
+    
+}
